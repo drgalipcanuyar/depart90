@@ -14,7 +14,7 @@ The frozen DEPART-90 model uses eight predictors and a score from 0 to 11. The e
 Authorship and citation
 Software author and maintainer: Galip Can Uyar, Department of Medical Oncology, Ankara Etlik City Hospital, Ankara, Türkiye (ORCID: https://orcid.org/0000-0002-0698-777X).
 
-The underlying prediction model is the work of the DEPART-90 study investigators. Software authorship does not replace authorship of the scientific study. Please cite the software using `CITATION.cff` and the version-specific Zenodo DOI once assigned. The manuscript citation will be added when available.
+The underlying prediction model is the work of the DEPART-90 study investigators. Software authorship does not replace authorship of the scientific study. Please cite the software using `CITATION.cff` and the version-specific Zenodo DOI: [10.5281/zenodo.25167372](https://doi.org/10.5281/zenodo.25167372). The manuscript citation will be added when available.
 
 License and limitations
 MIT license; see `LICENSE`. The retrospective model has not undergone prospective clinical impact evaluation. This software is not affiliated with or endorsed by JAMA Network.
