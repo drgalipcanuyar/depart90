@@ -6,15 +6,17 @@ authors:
   - given-names: "Galip Can"
     family-names: "Uyar"
     affiliation: "Department of Medical Oncology, Ankara Etlik City Hospital, Ankara, Türkiye"
-version: "1.0.0-rc.1"
+    orcid: "https://orcid.org/0000-0002-0698-777X"
+version: "1.0.0"
 license: MIT
 repository-code: "https://github.com/drgalipcanuyar/depart90"
+url: "https://drgalipcanuyar.github.io/depart90/"
 abstract: >
   DEPART-90 is a web-based research calculator designed to
-  estimate 90-day mortality risk among patients with advanced
-  solid tumors discharged home following an unplanned emergency
-  department visit. It is intended for research purposes and
-  is not a standalone clinical decision-making tool.
+  estimate 90-day mortality risk among adults with unresectable
+  stage III or stage IV solid tumors discharged home following
+  an unplanned emergency department visit. It is intended for
+  research purposes and is not a standalone clinical decision-making tool.
 keywords:
   - DEPART-90
   - Oncology

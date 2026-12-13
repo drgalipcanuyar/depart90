@@ -1,17 +1,18 @@
 # DEPART-90: 90-day mortality research calculator
 
-Version 1.0.0-rc.1 — release candidate, not yet publicly released.
+Version 1.0.0 — research software.
 
-Open `index.html` locally; no installation or external libraries. For adults with unresectable stage III or stage IV solid tumors discharged home following an unplanned ED visit. This is a research calculator, not an admission, discharge, or treatment decision tool.
+**Online calculator:** https://drgalipcanuyar.github.io/depart90/
 
-## Verification
-Run `node test_model.cjs` with Node.js. See `VERIFICATION.md` and `model_info.json` for aggregate checks.
+Open `index.html` locally; no installation or external libraries are required. For adults with unresectable stage III or stage IV solid tumors discharged home following an unplanned ED visit. Use information available before discharge. This is a research calculator, not an admission, discharge, or treatment decision tool. Prospective clinical impact has not been established.
 
-## Before release
-Confirm investigator and institutional approval, software creators and their affiliations/ORCIDs, software rights and license, browser tests, and publication timing. Replace release-candidate status and version consistently in the HTML, metadata, and documentation after approval. Do not add patient records or individual predictions. Do not imply endorsement by JAMA Network.
+## Model and verification
+The frozen DEPART-90 model uses eight predictors and a score from 0 to 11. The exact risk equation and aggregate verification are documented in `model_info.json` and `VERIFICATION.md`. Run `node test_model.cjs` with Node.js to repeat the mathematical checks. No patient-level data or individual predictions are included. Calculation takes place locally in the browser.
 
-## Publish
-Create a GitHub repository for these software files only. Upload the files at the repository root (not the ZIP itself). In Settings > Pages choose Deploy from a branch, main, /(root). Test the deployed URL. After approval, tag an immutable v1.0.0 release. Use Zenodo to archive the approved release or manually deposit a ZIP as software. Use one archive workflow only; cite the genuine version DOI once published.
+## Authorship and citation
+Software author and maintainer: Galip Can Uyar, Department of Medical Oncology, Ankara Etlik City Hospital, Ankara, Türkiye (ORCID: https://orcid.org/0000-0002-0698-777X).
 
-## License and citation
-Pending approval; do not treat this candidate as licensed for public redistribution. The author-approved license, creator metadata, and manuscript citation must be added before public release.
+The underlying prediction model is the work of the DEPART-90 study investigators. Software authorship does not replace authorship of the scientific study. Please cite the software using `CITATION.cff` and the version-specific Zenodo DOI once assigned. The manuscript citation will be added when available.
+
+## License and limitations
+MIT license; see `LICENSE`. The retrospective model has not undergone prospective clinical impact evaluation. This software is not affiliated with or endorsed by JAMA Network.
