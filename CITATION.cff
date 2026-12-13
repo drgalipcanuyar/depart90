@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use the DEPART-90 calculator in your research, please cite this software."
+title: "DEPART-90: A Web-Based 90-Day Mortality Prediction Calculator for Advanced Cancer"
+type: software
+authors:
+  - given-names: "Galip Can"
+    family-names: "Uyar"
+    affiliation: "Department of Medical Oncology, Ankara Etlik City Hospital, Ankara, Türkiye"
+version: "1.0.0-rc.1"
+license: MIT
+repository-code: "https://github.com/drgalipcanuyar/depart90"
+abstract: >
+  DEPART-90 is a web-based research calculator designed to
+  estimate 90-day mortality risk among patients with advanced
+  solid tumors discharged home following an unplanned emergency
+  department visit. It is intended for research purposes and
+  is not a standalone clinical decision-making tool.
+keywords:
+  - DEPART-90
+  - Oncology
+  - Emergency department
+  - Advanced cancer
+  - Mortality prediction
+  - Prognostic model
+  - Risk stratification
+  - Clinical prediction model
